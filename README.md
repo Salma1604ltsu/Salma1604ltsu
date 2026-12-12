@@ -44,6 +44,17 @@ I’m a cybersecurity-focused developer and security enthusiast building practic
 
 `Python` `Bash` `Linux` `Git` `GitHub` `HTML` `CSS` `JavaScript`
 
+## Selected projects
+
+| Project | What to review |
+| --- | --- |
+| [ThreatLens](https://github.com/Salma1604ltsu/ThreatLens) | Alert triage, incident lifecycle and access tests |
+| [SOC Sentinel](https://github.com/Salma1604ltsu/SOC-Sentinel) | Rule-based detection and event dashboard |
+| [RiskLens GRC](https://github.com/Salma1604ltsu/risklens-grc-platform) | Risk register, compliance, remediation and audit activity |
+| [Malware Detection System](https://github.com/Salma1604ltsu/malware-detection-system) | Static screening and offline API tests |
+| [Monitoring and Incident Response](https://github.com/Salma1604ltsu/monitoring-and-incident-response) | Splunk lab report and supporting screenshots |
+| [TryHackMe Re-Testing](https://github.com/Salma1604ltsu/TryHackMe-Re-Testing-Writeup) | Remediation review and evidence notes |
+
 ## 🚀 Featured Project
 
 ### 🔐 WebGuard — Web Application Security Platform
